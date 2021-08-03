@@ -9,7 +9,15 @@ Als weitere Ausbaustufe wäre die Anbindung von Diensten zur Volltextsuche (z.b.
 
 ## Entwicklungsprozess
 
+Der Entwicklungsprozess erfolgt mit agilen Methoden. Hierzu verwenden wir die Kanban-Methodik. Anforderungen an das System werden in ein Ticketsystem übersetzt und gemäß der Kanbanrichtlinien entwickelt, gereviewed und getestet.
+
 ## Team
+
+Das Team besteht aus zwei Mitgliedern:
+
+#### Lennart Hallenberger
+
+#### Florian Siepe
 
 ## Risikomanagement
 
