@@ -9,7 +9,25 @@ Als weitere Ausbaustufe wäre die Anbindung von Diensten zur Volltextsuche (z.b.
 
 ## Entwicklungsprozess
 
-Der Entwicklungsprozess erfolgt mit agilen Methoden. Hierzu verwenden wir die Kanban-Methodik. Anforderungen an das System werden in ein Ticketsystem übersetzt und gemäß der Kanbanrichtlinien entwickelt, gereviewed und getestet.
+### Allgemeines
+
+Der Entwicklungsprozess erfolgt mit agilen Methoden. Hierzu verwenden wir die Kanban-Methodik. Anforderungen an das System werden in ein Ticketsystem eingepflegt und inkrementell gemäß den Kanbanrichtlinien entwickelt, gereviewed und getestet.
+
+Die ermittellten Anforderungen werden in User Stories übersetzt und im Ticketsystem einem Entwickler zugewiesen. Beginnt dieser mit der Entwicklung setzt er das Ticket auf "In Progress" und beendet seine Entwickung, in dem er seine Code inkl. Tests in einem Pull Request bereitstellt. Dieser wird dann von einer anderen Person gereviewed. Teilweise kann diese Entwicklung auch mit Pair-Programming umgesetzt werden.
+
+Die Rollenvergabe zwischen Entwickler, Tester und Requirements Engineer kann dabei flexibel aber auch fest für einen gewissen Zeitraum sein. Hier ist insbesondere der fachliche Hintergrund der Teammitglieder zu berücksichtigen und sinnvoll einzusetzen.
+
+### CASE Werkzeuge
+
+Für dieses Projekt sollen folgende Werkzeuge und Tools verwendet werden:
+
+- Entwickungsumgebung nach Wahl (Intellij, VSCode...)
+  - Coderichtlinen & Styles sind jedoch zu vereinheitlichen ([Java Styleguide](https://google.github.io/styleguide/javaguide.html) / [Prettier](https://prettier.io))
+- Diagramme sind mit Plantuml zu erstellen
+- CI/CD wird über Github Actions bereitgestellt
+- Ticketsystem/Kanban-Board ist ebenfalls in Github Projekten zu verwalten
+- Testframeworks nach Eignung der verwendeten Technologien (JUnit...)
+- Reqview zur Dokumentierung der Anforderungen
 
 ## Team
 
