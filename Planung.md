@@ -17,7 +17,27 @@ Das Team besteht aus zwei Mitgliedern:
 
 #### Lennart Hallenberger
 
+Lennart Hallenberger ist seit 2016 tätig in der Softwareabteilung in der Weber Maschinenbau GmbH. Die Haupttätigkeiten
+umfassen Frontend-Entwicklung mit React, sowie die Entwicklung von Datenbanksystemen auf Basis von PostgreSQL. Dabei übernimmt er neben der
+Umsetzung auch die Anforderungsanalyse und Abstimmung der Anforderungen mit den Stakeholdern.
+
+Projektaufgaben:
+
+- Requirements Engineering
+- Dokumentation
+- Frontend Entwicklung
+- Tester
+
 #### Florian Siepe
+
+Florian Siepe ist seit 2016 bei den Viessmann Werken angestellt und beschäftigt sich dort insbesondere der Entwicklung und Wartung von Backendsystemen. Zu dem ihn bekannten Technologien zählen Java-Frameworks wie Spring Boot & Quarkus, als auch Relationen- und Graphdatenbanksysteme. Im Bereich der Frontendentwicklung hat er fundierte Kenntnisse in Angular.
+ 
+Projektaufgaben:
+
+- Backend Entwicklung
+- Frontend Entwicklung
+- CI/CD Verantwortlicher
+- Tester
 
 ## Risikomanagement
 
