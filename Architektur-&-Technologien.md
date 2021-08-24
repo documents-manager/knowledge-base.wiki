@@ -1,6 +1,6 @@
 ## Architektur
 
-
+![Architektur Diagramm](https://github.com/documents-manager/knowledge-base/blob/main/diagrams/archtecture.png)
 
 ## Verwendete Technologien
 
@@ -42,8 +42,36 @@ Das Backendsystem soll eine REST-Schnittstelle für den Client bereitstellen, ü
 
 Aufgrund des technischen Hintergrunds und der Erfahrung der Teammitglieder soll hierbei auf Java basierende Technologien zurückgegriffen werden. Hier zählen zu den bekanntesten Frameworks
 
-- Spring Boot
-- Quarkus
+- [Spring Boot](https://spring.io/projects/spring-boot)
+- [Quarkus](https://quarkus.io)
 
 ### Spring Boot
 
+- Framework zur Entwicklung von Webanwendungen
+- Folgt "Convention over Configuration" Ansatz
+- Bildet breites Spektrum am Use-Cases im Webbereich ab (DB, Security...)
+- Ausgreift und vielfach genutzt 
+- Teilweise schwegewichtige Lösung mit hohen Resourceverbrauch
+  - Eingebetteter Webserver
+  - Konfiguration/Initialisierung des Frameworks zur Laufzeit
+  - Oft wird nur ein Teil des Feature-Sets genutzt
+
+### Quarkus
+
+- Leichtgewichtiges Framework zur Entwicklung von containerbasierte Microserviceumgebungen
+- Verfolgt "Container-first" Ansatz
+  - Benötigte Libraries/Funktionalität muss bei Bedarf explizit hinzugefügt werden
+  - -> Geringer Resourceverbrauch
+- Kleiner Funktionsumfang als Spring Boot
+
+Basierend auf dieser (kurzen und unvollständigen) Einschätzung wird für das Projekt Quarkus eingesetzt.
+
+## Frontend
+
+Das Frontend soll als Single-Page-Application (SPA) entickelt werden. Hier sind folgende Javascript Frameworks & Libraries etabiert und daher relevant:
+
+- [Angular](https://angular.io)
+- [React](https://reactjs.org)
+- [Vue.js](https://vuejs.org)
+
+Aufgrund der bisherigen Erfahrung der Teammitglieder mit React & Angular soll Angular eingesetzt werden. Im Vergleich zu React, welches zunächst lediglich eine Library zur Implementierung des MVC-Patterns ist und daher lediglich ein Grundgerüst bietet, sodass es durch viele weitere Bibliotheken (z.b. Routing) manuell erweitert werden muss, während Angular selbst als Framework diese Funktionalitäten bereits mitbringt. 
