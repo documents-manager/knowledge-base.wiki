@@ -59,4 +59,10 @@ Projektaufgaben:
 
 ## Risikomanagement
 
+Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder. Die Gegenmaßnahme besteht aus einem Zeitplan, welcher Meilensteine des Projekts definiert. Des Weiteren werden regelmäßige Absprachen mit dem Betreuer der Universität gehalten um, den aktuellen Stand des Projekts zu besprechen.
+
 ## Zeitplan
+
+ToDo: 
+- MVP definieren 
+- Meilensteinen zum Erreichen des MVP definieren
