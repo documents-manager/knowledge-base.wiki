@@ -63,6 +63,21 @@ Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder
 
 ## Zeitplan
 
-ToDo: 
-- MVP definieren 
-- Meilensteinen zum Erreichen des MVP definieren
+### Zwischenziel Backend | 31.12.21
+- Persistierung von Dokumenten und Daten (S3 Server)
+- Verknüpfung der Dokumente mit Metadaten (Labels, Epics)
+- Texterkennung (OCR) für hochgeladene Dokumente
+- Volltextsuche mittels Elasticsearch
+
+### Zwischenziel Frontend | 31.03.21
+- Erstellung eines Mockups
+- Dialog zum Hochladen neuer Dokumente
+- Anpassen von Labels und Epics
+- Möglichkeit zur Suche von Dokumenten anhand von Eingegebenen Begriffen
+- Sortierung von Dokumenten anhand von Eigenschaften (Alphabetisch, Datum, Label, etc.)
+
+### Definition MVP (Minimum Viable Product) | 31.03.22
+- Upload und Speicherung von Dokumenten
+- Einsicht der Dokumente mit Metadaten über Webinterface
+- Sortierung der Dokumente durch Zuordnung von Labels und Epics
+- Suchen von Dokumenten anhand verschiedener Eigenschaften (Titel, Inhalt, Label, Epic, Datum)
