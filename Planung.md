@@ -74,10 +74,20 @@ Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder
 - Dialog zum Hochladen neuer Dokumente
 - Anpassen von Labels und Epics
 - Möglichkeit zur Suche von Dokumenten anhand von Eingegebenen Begriffen
-- Sortierung von Dokumenten anhand von Eigenschaften (Alphabetisch, Datum, Label, etc.)
+- Sortierung von Dokumenten anhand von Eigenschaften (Alphabetisch, Datum, Epic, etc.)
 
 ### Definition MVP (Minimum Viable Product) | 31.03.22
 - Upload und Speicherung von Dokumenten
 - Einsicht der Dokumente mit Metadaten über Webinterface
 - Sortierung der Dokumente durch Zuordnung von Labels und Epics
 - Suchen von Dokumenten anhand verschiedener Eigenschaften (Titel, Inhalt, Label, Epic, Datum)
+Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Wintersemester 21/22.
+
+### Definition MLP (Minimum Lovable Product) | ---
+- Dashboard: Zuletzt erstellt / geändert, Referenzen
+- Filtern von Attributen in Suche
+- Filtern von Attributen in Tabelle
+- Eingebettete Ansicht von Assets
+- Theming (dark/light mode)
+- Mandantenfähigkeit
+- Auto Tagging (Regelbasierte Abläufe)
