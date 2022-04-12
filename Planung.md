@@ -76,12 +76,13 @@ Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder
 - Möglichkeit zur Suche von Dokumenten anhand von Eingegebenen Begriffen
 - Sortierung von Dokumenten anhand von Eigenschaften (Alphabetisch, Datum, Epic, etc.)
 
-### Definition MVP (Minimum Viable Product) | 31.03.22
+### Definition MVP (Minimum Viable Product) | Soll: 31.03.22, Ist: 12.04.2022
+Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Wintersemester 21/22.
+
 - Upload und Speicherung von Dokumenten
 - Einsicht der Dokumente mit Metadaten über Webinterface
 - Sortierung der Dokumente durch Zuordnung von Labels und Epics
 - Suchen von Dokumenten anhand verschiedener Eigenschaften (Titel, Inhalt, Label, Epic, Datum)
-Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Wintersemester 21/22.
 
 ### Definition MLP (Minimum Lovable Product) | ---
 - Dashboard: Zuletzt erstellt / geändert, Referenzen
@@ -90,4 +91,5 @@ Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Winte
 - Eingebettete Ansicht von Assets
 - Theming (dark/light mode)
 - Mandantenfähigkeit
-- Auto Tagging (Regelbasierte Abläufe)
+- Auto Tagging (Regelbasierte Abläufe) -> Ablage/Hinzufügen über FTP
+- Erstellen von Dokumenten über E-Mail
