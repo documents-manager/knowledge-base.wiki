@@ -1,11 +1,13 @@
 ## Kurzbeschreibung
 
-Bei Projekt handelt es sich um eine Dokumentenmanagementsystem für analoge Dokumente. Ziel soll sein, eingescannte Dokumente, die z.b. per Post kommen, systematisch abzulegen, sortieren, miteinander verknüpfen, sowie die Dokumente digital durchsuchbar zu machen. Dadurch soll eine zeitaufwändige, analoge Suche nach gedruckten Dokumenten in dicken Ordnern vermieden werden.
+Bei dem Projekt handelt es sich um ein Dokumentenmanagementsystem für analoge Dokumente.
 
-Hierzu soll eine Webanwendung, sowie REST-basiertem Backend implementiert, in der Dokumente (als PDF, Docx,...) hochgeladen werden können und mittels Labels gruppiert und mit Notizen/Beschreibungen versehen werden können.
+Ziel ist es Dokumente digital systematisch ablegen und leicht wiederfinden zu können
+Hierdurch soll die umständliche Aufbewahrung und Suche von physischen Dokumenten obsolet werden.
 
-Als weitere Ausbaustufe wäre die Anbindung von Diensten zur Volltextsuche (z.b. durch eine Elastic Search) und die Nutzung von OCR Diensten zur Erhöhung der Durchsuchbarkeit.
-
+Dazu wird eine Anwendung bestehend aus einer Weboberfläche mit REST-basiertem Backend entwickelt. 
+Diese ermöglicht neben dem Hochladen von Dokumenten (als PDF, Docx, ...) das Ergänzen von Metadaten wie einer Beschreibung oder Labels zur Kategorisierung.
+Desweiteren bietet die Anwendung eine Suche, welche das Auffinden der Dokumente anhand von Titel, Labeln oder dem Inhalt ermöglicht.
 
 ## Entwicklungsprozess
 
@@ -13,7 +15,8 @@ Als weitere Ausbaustufe wäre die Anbindung von Diensten zur Volltextsuche (z.b.
 
 Der Entwicklungsprozess erfolgt mit agilen Methoden. Hierzu verwenden wir die Kanban-Methodik. Anforderungen an das System werden in ein Ticketsystem eingepflegt und inkrementell gemäß den Kanbanrichtlinien entwickelt, gereviewed und getestet.
 
-Die ermittellten Anforderungen werden in User Stories übersetzt und im Ticketsystem einem Entwickler zugewiesen. Beginnt dieser mit der Entwicklung setzt er das Ticket auf "In Progress" und beendet seine Entwickung, in dem er seine Code inkl. Tests in einem Pull Request bereitstellt. Dieser wird dann von einer anderen Person gereviewed. Teilweise kann diese Entwicklung auch mit Pair-Programming umgesetzt werden.
+Die ermittellten Anforderungen werden in User Stories übersetzt und im Ticketsystem einem Entwickler zugewiesen. Beginnt dieser mit der Entwicklung setzt er das Ticket auf "In Progress" und beendet seine Entwickung, in dem er seine Code inkl. Tests in einem Pull Request bereitstellt. Dieser wird dann von einer anderen Person reviewed. 
+Dabei wird die Entwicklung durch Pair-Programming ergänzt.
 
 Die Rollenvergabe zwischen Entwickler, Tester und Requirements Engineer kann dabei flexibel aber auch fest für einen gewissen Zeitraum sein. Hier ist insbesondere der fachliche Hintergrund der Teammitglieder zu berücksichtigen und sinnvoll einzusetzen.
 
@@ -40,7 +43,6 @@ umfassen Frontend-Entwicklung mit React, sowie die Entwicklung von Datenbanksyst
 Umsetzung auch die Anforderungsanalyse und Abstimmung der Anforderungen mit den Stakeholdern.
 
 Projektaufgaben:
-
 - Requirements Engineering
 - Dokumentation
 - Frontend Entwicklung
@@ -51,7 +53,6 @@ Projektaufgaben:
 Florian Siepe ist seit 2016 bei den Viessmann Werken angestellt und beschäftigt sich dort insbesondere der Entwicklung und Wartung von Backendsystemen. Zu dem ihn bekannten Technologien zählen Java-Frameworks wie Spring Boot & Quarkus, als auch Relationen- und Graphdatenbanksysteme. Im Bereich der Frontendentwicklung hat er fundierte Kenntnisse in Angular.
  
 Projektaufgaben:
-
 - Backend Entwicklung
 - Frontend Entwicklung
 - CI/CD Verantwortlicher
@@ -59,7 +60,7 @@ Projektaufgaben:
 
 ## Risikomanagement
 
-Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder. Die Gegenmaßnahme besteht aus einem Zeitplan, welcher Meilensteine des Projekts definiert. Des Weiteren werden regelmäßige Absprachen mit dem Betreuer der Universität gehalten um, den aktuellen Stand des Projekts zu besprechen.
+Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder. Die Gegenmaßnahme besteht aus einem Zeitplan, welcher Meilensteine des Projekts definiert. Des Weiteren werden Absprachen mit dem Betreuer der Universität gehalten um, den aktuellen Stand des Projekts zu besprechen.
 
 ## Zeitplan
 
@@ -77,7 +78,7 @@ Der größte Risikofaktor des Projekts ist die Verfügbarkeit der Teammitglieder
 - Sortierung von Dokumenten anhand von Eigenschaften (Alphabetisch, Datum, Epic, etc.)
 
 ### Definition MVP (Minimum Viable Product) | Soll: 31.03.22, Ist: 12.04.2022
-Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Wintersemester 21/22.
+Zeitüberschreitung durch Überschätzung der verfügbaren Zeit nach dem Wintersemester 21/22.
 
 - Upload und Speicherung von Dokumenten
 - Einsicht der Dokumente mit Metadaten über Webinterface
@@ -85,7 +86,7 @@ Zeitüberschreitung durch Fehleinschätzung der Verfügbaren Zeit nach dem Winte
 - Suchen von Dokumenten anhand verschiedener Eigenschaften (Titel, Inhalt, Label, Epic, Datum)
 
 ### Definition MLP (Minimum Lovable Product) | ---
-- Dashboard: Zuletzt erstellt / geändert, Referenzen
+- Dashboard: Zuletzt erstellt / geändert, Referenzen, etc.
 - Filtern von Attributen in Suche
 - Filtern von Attributen in Tabelle
 - Eingebettete Ansicht von Assets
