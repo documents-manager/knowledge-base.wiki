@@ -34,7 +34,7 @@ Infrage kommende Datenbankparadigma:
 
 **Fazit**
 
-Aufgrund der festen Struktur und Integritätseingenschaften bei gleichzeitig guter Werkzeugunterstützung stellen relationale Datenbanken einen geeigneten Datenbanksystem zur Verwaltung der Dokumente. Hierfür soll [PostgreSQL](https://www.postgresql.org) als freies Datenbanksystem eingesetzt werden. Gleichzeitig ist eine relationale Datenbank nur stark eingeschränkt für unstrkuturierte Suchen, wie sie bei Freitextsuchen entstehen, geeignet, sodass Dokumentenbasierte Systeme ihre Stärken ausspielen. Daher wird für die Suche von Dokumenten [ElasticSearch](https://www.elastic.co/) eingesetzt.
+Aufgrund der festen Struktur und Integritätseingenschaften bei gleichzeitig guter Werkzeugunterstützung stellen relationale Datenbanken einen geeigneten Datenbanksystem zur Verwaltung der Dokumente. Hierfür soll [PostgreSQL](https://www.postgresql.org) als freies Datenbanksystem eingesetzt werden. Gleichzeitig ist eine relationale Datenbank nur stark eingeschränkt für unstrkuturierte Suchen, wie sie bei Freitextsuchen entstehen, geeignet, sodass Dokumentenbasierte Systeme ihre Stärken ausspielen. Daher wird für die Suche von Dokumenten [ElasticSearch](https://www.elastic.co/) eingesetzt. Diese wird ergänzt durch [Tesseract](https://github.com/tesseract-ocr/tessdoc/) und [Apache Tika](https://tika.apache.org).
 
 ## Backend
 
